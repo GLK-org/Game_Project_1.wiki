@@ -13,7 +13,8 @@ Właściwości techniczne projektu:
          - renderowane scen 2D złożonych z warstwy tła i 3-4 warstw interakcji;
          - prosty kontroler animacji wrażliwej na kontekst;
          - grafika i animacja oparta na obrazach sprite;
-         - (opcjonalnie) pixel shader;
+         - (opcjonalne) oświetlenie punktowe; 
+         - (opcjonalne) pixel shader;
      2. Kontroler zdarzeń audio dla wrażliwych na kontekst efektów dźwiękowych; 
      3. Obsługa I/O, (opcjonalne) zapis gry;
      4. Prosty logger zwracający informacje minimum o czterech stopniach (FATAL, ERROR, WARN, INFO);
