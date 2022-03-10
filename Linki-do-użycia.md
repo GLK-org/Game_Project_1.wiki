@@ -1,3 +1,9 @@
+Przykład kodu elementów inicjalizacji ze strony Ms:
+https://docs.microsoft.com/en-us/windows/win32/direct3d12/creating-a-basic-direct3d-12-component#code-example-for-a-simple-app
+
+***
+
+
 https://docs.microsoft.com/en-us/windows/win32/direct3d12/directx-12-programming-guide
 https://www.tutorialspoint.com/directx/directx_graphics_pipeline.htm?fbclid=IwAR2R9rBiPZAHPytvWV7GbsrNxNvWuxkXBRQ0wS2182Ug10P2i4GJcs0Neqw
 https://en.wikipedia.org/wiki/Graphics_pipeline?fbclid=IwAR0wNPWv5mkY5u74sily-OWy7Upy_bXIKEe2uysK4sz9xWITzQswExLQwGU#Structure
