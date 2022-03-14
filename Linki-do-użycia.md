@@ -12,6 +12,8 @@ https://www.tutorialspoint.com/directx/directx_components.htm?fbclid=IwAR3FtYmkL
 http://graphics.stanford.edu/~ianbuck/proj/Nintendo/node5.html?fbclid=IwAR1FdANOepg84w-HxvoTw8bwEte0CGzpQOH_ptVanRM4YWWgJiumR6qtSQQ
 
 ***
+Dokumentacja:
+
 
 Książki rekomendowane:
 https://gamedev.stackexchange.com/questions/12299/what-are-some-good-books-which-detail-the-fundamentals-of-graphics-processing?fbclid=IwAR20-7Z9pjSsjOYEpWXunI2BgFJIaupffC2VNG2sRWBpxC4CLA-6ecqnvrs
