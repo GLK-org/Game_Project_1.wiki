@@ -14,6 +14,7 @@ http://graphics.stanford.edu/~ianbuck/proj/Nintendo/node5.html?fbclid=IwAR1FdANO
 ***
 Dokumentacja:
 https://docs.microsoft.com/en-us/windows/win32/api/d2d1/nf-d2d1-id2d1rendertarget-createbitmap(d2d1_size_u_constd2d1_bitmap_properties__id2d1bitmap)
+https://docs.microsoft.com/pl-pl/dotnet/api/system.windows.forms.control.canfocus?view=windowsdesktop-6.0
 
 Książki rekomendowane:
 https://gamedev.stackexchange.com/questions/12299/what-are-some-good-books-which-detail-the-fundamentals-of-graphics-processing?fbclid=IwAR20-7Z9pjSsjOYEpWXunI2BgFJIaupffC2VNG2sRWBpxC4CLA-6ecqnvrs
