@@ -25,4 +25,7 @@ Właściwości techniczne projektu:
 Opis gry:
 Celem gry jest rozwiązanie 4 głównych zagadek w określonym limicie czasowym. Istnieje jedno dodatkowe zadanie. 
 Zagadki rozmieszczone są pojedynczo, w czterech pokojach rozmieszczonych w czterech kierunkach, połączonych z jednym pokojem, Hub'em.
-Gracz zostaje umieszczony w Hub'ie, ma dowolność kolejności rozwiązywania. Każdy pokój ma swój odmienny styl, klimat. Gracz ma możliwość przechowania przedmiotów i używania ich na obiektach interaktywnych w celu wykonania zadań. Do wykonania zadania dodatkowego wymagane jest użycie przedmiotów z każdego pokoju w innym.  
+Gracz zostaje umieszczony w Hub'ie, ma dowolność kolejności rozwiązywania. Każdy pokój ma swój odmienny styl, klimat. Gracz ma możliwość przechowania przedmiotów i używania ich na obiektach interaktywnych w celu wykonania zadań. Do wykonania zadania dodatkowego należy użyć po 1 przedmiocie znalezionym w każdym z pokojów w innym.
+
+Fabuła:
+Gracz kontroluje znanego i niezbyt rozgarniętego aktora kina science fiction - John'a Kompilerovsky'iego, ktory został zaproszony na trefnie brzmiące rozdanie nagród w Kolumbii. Ten, bez zastanowienia, udał się na miejsce. Został on uprowadzony i obudził się w nieznanym budynku pełnym zagadek. Okazuje się, że został pochwycony przez kosmitę który wciągnął się w jego show podczas monitorowania rozwoju ludzkości. Musi rozwiązać cztery główne zagadki które nawiązują do jego aktorskiej historii. 
