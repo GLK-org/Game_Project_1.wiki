@@ -18,5 +18,10 @@ https://docs.microsoft.com/pl-pl/dotnet/api/system.windows.forms.control.canfocu
 https://docs.microsoft.com/en-us/windows/win32/com/structure-of-com-error-codes
 https://docs.microsoft.com/en-us/windows/win32/inputdev/mouse-input
 
+Materiały wideo:
+https://www.youtube.com/watch?v=2vrEIhAajhM&t=567s - Ten bardziej do organizacja projektu, tworzenia dll, pcheaderów, loggery itp. 
+
+https://www.youtube.com/watch?v=p91FvlnyOyo&list=PLKK11Ligqitij8r6hd6tfqqesh3T_xWJA - Playlista do gościa z którego jest ta animacja z elipsą, uwaga, bo mocno gmatwa
+
 Książki rekomendowane:
 https://gamedev.stackexchange.com/questions/12299/what-are-some-good-books-which-detail-the-fundamentals-of-graphics-processing?fbclid=IwAR20-7Z9pjSsjOYEpWXunI2BgFJIaupffC2VNG2sRWBpxC4CLA-6ecqnvrs
